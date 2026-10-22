@@ -12,6 +12,7 @@ ModelShot renders Blockbench and low-poly models in the browser. These pages des
 
 - [Realtime renderer](Realtime-renderer) — passes, pixel-art sampling, transparency, context loss
 - [Path tracer](Path-tracer) — API, determinism, alpha, sides and order on every ray, lighting
+- [Look presets](Look-presets) — the shared look parameters both renderers read
 - [Camera](Camera) — the shared camera, frame-to-fit, controls
 
 ## Project

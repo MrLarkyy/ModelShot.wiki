@@ -12,6 +12,7 @@
 
 - [Realtime renderer](Realtime-renderer)
 - [Path tracer](Path-tracer)
+- [Look presets](Look-presets)
 - [Camera](Camera)
 
 **Project**
