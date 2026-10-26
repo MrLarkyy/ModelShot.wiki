@@ -21,4 +21,5 @@
 - [Brand](Brand)
 - [Landing page](Landing-page)
 - [App](App)
+- [Embed](Embed)
 - [Testing](Testing)
