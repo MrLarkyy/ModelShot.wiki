@@ -21,5 +21,6 @@ ModelShot renders Blockbench and low-poly models in the browser. These pages des
 - [Brand](Brand) — tokens, contrast rules, fonts, logo and icons, licences
 - [Landing page](Landing-page) — layout, hosting at / and /app/, the local file handoff, motion, tests
 - [App](App) — opening models, panels, shortcuts, render and export, local state, offline, limits
+- [Hosting](Hosting) — GitHub Pages, layout and URLs, CSP, caching, the deploy workflow and its opt-in switch
 - [Embed](Embed) — the <modelshot-viewer> element and iframe, parameters, CORS, limits, privacy
 - [Testing](Testing) — unit and browser layers, goldens, budgets, CI
